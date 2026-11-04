@@ -10,5 +10,6 @@ export class CategoriaModel {
     this.descripcion = "";
     Object.assign(this, options);
     this.id = String(this.id ?? "");
+    this.fotos = Array.isArray(this.fotos) ? this.fotos : [];
   }
 }

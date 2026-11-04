@@ -66,6 +66,13 @@
             <section id="vista-formulario" hidden>
                 <header class="header"><h1><span class="modo">Agregar</span> categoría</h1></header>
                 <form class="formulario panel" novalidate>
+                
+                    <label class="subida"><span class="material-symbols-outlined">add_a_photo</span><span
+                        class="subida-texto">Toca para subir fotos o arrástralas aquí</span><input type="file"
+                        accept="image/*" multiple hidden></label>
+                    <div class="miniaturas"></div>
+
+                    
                     <div class="campo">
                         <label for="nombre-categoria">Nombre *</label>
                         <input id="nombre-categoria" name="nombre" data-col="0" maxlength="40" required>
