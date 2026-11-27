@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#a11a12">
+    <meta name="description" content="Galletas artesanales hechas con amor. Descubre el catálogo de Love Cookies.">
+    <title>Catálogo | Love Cookies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/tiendaStyle.css">
+    <script type="module" src="JS/controllers/tiendaController.js"></script>
+</head>
+<body>
+    <div class="aviso">Galletas artesanales hechas con amor <span aria-hidden="true">♥</span></div>
+    <header class="barra">
+        <a class="marca" href="#inicio" aria-label="Love Cookies, inicio">
+            <img src="src/Love_cookies.png" alt="">
+            <span>Love <strong>Cookies</strong></span>
+        </a>
+        <nav class="navegacion" aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#nosotros">Nosotros</a>
+        </nav>
+        <a class="acceso-admin" href="Admin/inicio.html">Administración</a>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-contenido">
+                <p class="sobretitulo">RECIÉN HORNEADAS PARA TI</p>
+                <h1>Un pequeño antojo,<br><em>un gran momento.</em></h1>
+                <p class="hero-descripcion">Galletas artesanales preparadas con ingredientes deliciosos y mucho cariño.</p>
+                <a class="boton-principal" href="#catalogo">Explorar catálogo <span aria-hidden="true">→</span></a>
+                <div class="hero-nota"><span aria-hidden="true">✦</span> Hechas a mano, una por una</div>
+            </div>
+            <div class="hero-imagen" role="img" aria-label="Galletas con chispas de chocolate recién horneadas">
+                <span class="sello">HECHAS<br>CON AMOR</span>
+            </div>
+            <div class="hero-decoracion" aria-hidden="true">✳</div>
+        </section>
+
+        <section class="catalogo seccion" id="catalogo">
+            <div class="encabezado-catalogo">
+                <div>
+                    <p class="sobretitulo">NUESTROS FAVORITOS</p>
+                    <h2>Un catálogo para <em>enamorarte</em></h2>
+                    <p class="intro-catalogo">Encuentra tu próxima galleta favorita.</p>
+                </div>
+                <label class="busqueda">
+                    <span aria-hidden="true">⌕</span>
+                    <input type="search" id="buscar-producto" placeholder="Buscar galletas..." aria-label="Buscar productos">
+                </label>
+            </div>
+            <div class="filtros-categorias" id="filtros-categorias" aria-label="Filtrar por categoría"></div>
+            <p class="estado-catalogo" id="estado-catalogo" role="status" hidden></p>
+            <div class="productos-grid" id="productos-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="franja" id="nosotros">
+            <span class="franja-icono" aria-hidden="true">♡</span>
+            <div>
+                <p class="sobretitulo">UN DETALLE QUE SE SIENTE</p>
+                <h2>Elaboradas con cariño,<br>para compartir (o no).</h2>
+            </div>
+            <a href="#catalogo">Descubre el catálogo <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <a class="marca" href="#inicio">
+            <img src="src/Love_cookies.png" alt="">
+            <span>Love <strong>Cookies</strong></span>
+        </a>
+        <p>Un poquito de amor en cada galleta.</p>
+        <small>© <span id="anio"></span> Love Cookies</small>
+    </footer>
+</body>
+</html>
