@@ -25,15 +25,17 @@
    flex;gap:12px;
 }
 
-.actions button{
+.actions button,.actions .tienda-link{
+   display:inline-block;
    padding:10px 16px;
    border:0;
    border-radius:8px;
    background-color:#a11a12;
    color:white;cursor:pointer;
+   text-align:center;
 }
 
-.actions button:hover{
+.actions button:hover,.actions .tienda-link:hover{
    background-color:#87100a;
    box-shadow:0 6px 18px rgba(214,31,15,.947);
 }
